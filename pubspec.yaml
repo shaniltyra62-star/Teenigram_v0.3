@@ -1,0 +1,13 @@
+name: teenigram
+description: Teenigram - a messenger built on Supabase.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.0
+  image_picker: ^1.1.2
+flutter:
+  uses-material-design: true
