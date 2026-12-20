@@ -123,7 +123,11 @@ class _NewChatScreenState extends State<NewChatScreen> {
                       ? Checkbox(value: picked, onChanged: null)
                       : null,
                   onTap: () {
-                    if (!widget.group) return _startDirect(p);
+                    if (!widget.group) {
+  _startDirect(p);
+  return;
+}
+
                     setState(
                       () => picked
                           ? _picked.remove(p['id'])
